@@ -15,7 +15,7 @@ public class calc1{
     }
     public static void main (String [] args){
         sysout("Kamal - Arjun Here");
-        sysout("Hello, welcome. vanacum");
+        sysout("Hello, welcome. vanacumings");
         sysout("addition");
         sysout("enter number 1");
         Scanner sc=new Scanner(System.in);
